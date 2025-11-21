@@ -1,0 +1,101 @@
+1️⃣ Représenter le plateau
+
+Tu as un plateau 3×3, donc tu peux le représenter avec une liste de 9 éléments.
+
+Chaque élément correspond à une case : vide (""), "X", ou "O".
+
+L’indice de la liste sera la position de la case (0 à 8).
+
+Conseil : dessine le plateau sur papier et numérote les cases de 0 à 8 pour visualiser les indices.
+
+2️⃣ Afficher le plateau
+
+Tu dois créer une fonction pour afficher le plateau dans le terminal.
+
+Le plateau doit être lisible, par exemple avec des séparateurs | et des lignes -----.
+
+Remplace les cases vides par un espace ou un symbole neutre pour que ça soit plus clair.
+
+Astuce : boucle sur les lignes du plateau pour générer l’affichage au lieu d’écrire chaque ligne à la main.
+
+3️⃣ Gérer le tour d’un joueur
+
+Demande à l’utilisateur de choisir un numéro de case (0–8).
+
+Vérifie que la case est vide avant de placer le symbole.
+
+Alterne le tour : après "X", c’est "O", et vice versa.
+
+Attention : l’utilisateur peut entrer un chiffre invalide ou une case déjà occupée. Il faut donc boucler jusqu’à ce qu’il donne un choix valide.
+
+4️⃣ Vérifier la victoire
+
+Tu dois tester toutes les combinaisons gagnantes :
+
+3 lignes
+
+3 colonnes
+
+2 diagonales
+
+Si le symbole du joueur est présent sur les 3 cases d’une combinaison → victoire.
+
+Conseil : stocke ces combinaisons dans une liste pour pouvoir les tester dans une boucle.
+
+5️⃣ Vérifier le match nul
+
+Si toutes les cases sont remplies et qu’il n’y a pas de victoire → match nul.
+
+Donc, après chaque tour, teste d’abord la victoire, puis le match nul.
+
+6️⃣ Créer la fonction IA
+
+La fonction prend en entrée le plateau et le signe de l’IA.
+
+Elle doit retourner l’indice de la case où l’IA va jouer.
+
+Commence simple :
+
+Choisis une case vide au hasard.
+
+Ensuite, tu peux améliorer :
+
+Si l’IA peut gagner → joue cette case.
+
+Si l’adversaire peut gagner au tour suivant → bloque-le.
+
+Astuce : pour tester si quelqu’un peut gagner, imagine le plateau si tu jouais dans une case vide et vérifie la victoire.
+
+7️⃣ Boucle de jeu principale
+
+Tant que la partie n’est pas terminée :
+
+Affiche le plateau
+
+Joue le joueur ou l’IA selon le tour
+
+Vérifie la victoire
+
+Vérifie le match nul
+
+Passe au tour suivant
+
+Important : la boucle doit s’arrêter dès qu’il y a un gagnant ou un match nul.
+
+8️⃣ Organisation générale du projet
+
+Fonctions à créer :
+
+Affichage du plateau
+
+Tour du joueur humain
+
+Vérification de la victoire
+
+Vérification du match nul
+
+IA
+
+Boucle principale du jeu
+
+Variable centrale : la liste board de 9 éléments.
